@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShrUmi DjAga - Осень. Сказочный чертог | Электролес</title>
+    <meta name="description" content="Промо-страница сингла 'Осень. Сказочный чертог' на стихи Бориса Пастернака. Несколько версий исполнения от ShrUmi DjAga.">
+    <meta name="keywords" content="Осень Сказочный чертог, Борис Пастернак, стихотворение Пастернака, ShrUmi DjAga, нейромузыка, музыка ИИ, песня на стихи, Электролес, промо-страница, лендинг, Дмитрий Скородько, вайбкодер, ИИ, AI">
+    <meta name="author" content="Дмитрий Скородько">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://shrumi.github.io/Osen/">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="music.album">
+    <meta property="og:site_name" content="ShrUmi DjAga">
+    <meta property="og:title" content="ShrUmi DjAga — Осень. Сказочный чертог">
+    <meta property="og:description" content="Промо-страница сингла на стихи Бориса Пастернака: несколько версий исполнения, плеер и полный текст стихотворения.">
+    <meta property="og:url" content="https://shrumi.github.io/Osen/">
+    <meta property="og:image" content="https://shrumi.github.io/Osen/cover.jpg">
+    <meta property="og:locale" content="ru_RU">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ShrUmi DjAga — Осень. Сказочный чертог">
+    <meta name="twitter:description" content="Сингл на стихи Бориса Пастернака: несколько версий, плеер и полный текст.">
+    <meta name="twitter:image" content="https://shrumi.github.io/Osen/cover.jpg">
+
+    <!-- Schema.org: музыкальная запись -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MusicRecording",
+      "name": "Осень. Сказочный чертог",
+      "url": "https://shrumi.github.io/Osen/",
+      "description": "Песня на стихи Бориса Пастернака в нескольких версиях исполнения от нейромузыканта ShrUmi DjAga.",
+      "inLanguage": "ru-RU",
+      "image": "https://shrumi.github.io/Osen/cover.jpg",
+      "byArtist": { "@type": "MusicGroup", "name": "ShrUmi DjAga" },
+      "inAlbum": { "@type": "MusicAlbum", "name": "Электролес" },
+      "lyrics": { "@type": "CreativeWork", "author": { "@type": "Person", "name": "Борис Пастернак" } },
+      "sameAs": "https://band.link/shrumi_djaga"
+    }
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="page-background"></div>
+    
+    <div class="app">
+        <header class="header">
+            <div class="container">
+                <h1 class="header__artist">ShrUmi DjAga</h1>
+            </div>
+        </header>
+
+        <main class="main container">
+            <section class="hero">
+                <a class="artist-badge" href="https://band.link/shrumi_djaga" target="_blank" rel="noopener" aria-label="ShrUmi DjAga на band.link">
+                    <img class="artist-badge__avatar" src="avatar.jpg" alt="Аватар ShrUmi DjAga" width="48" height="48">
+                    <span class="artist-badge__link">band.link/shrumi_djaga</span>
+                </a>
+                <div class="hero__cover-wrapper">
+                    <img src="cover.jpg" alt="Обложка - Осень. Сказочный чертог" class="hero__cover" loading="eager" width="500" height="500">
+                </div>
+                
+                <div class="hero__content">
+                    <h2 class="hero__title">Осень. Сказочный чертог</h2>
+                    <p class="hero__subtitle">на стихи Бориса Пастернака</p>
+                    
+                    <div class="main-player" id="main-player">
+                        <div class="main-player__info">
+                            <span class="main-player__current-track" id="current-track-name">Осень. Сказочный чертог (Main)</span>
+                        </div>
+                        <div class="main-player__controls">
+                            <button class="player-btn player-btn--play" id="play-pause-btn" aria-label="Воспроизвести/Пауза">
+                                <svg viewBox="0 0 24 24" class="icon-play"><path d="M8 5v14l11-7z"/></svg>
+                                <svg viewBox="0 0 24 24" class="icon-pause"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+                            </button>
+                            <div class="progress-bar" id="progress-container">
+                                <div class="progress-bar__fill" id="progress-fill"></div>
+                            </div>
+                            <span class="main-player__time" id="time-display">0:00 / 0:00</span>
+                            <div class="volume-control">
+                                <button class="volume-btn" id="volume-btn" aria-label="Звук">
+                                    <svg viewBox="0 0 24 24" class="icon-volume"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
+                                </button>
+                                <input type="range" class="volume-slider" id="volume-slider" min="0" max="1" step="0.1" value="1" aria-label="Громкость">
+                            </div>
+                        </div>
+                        <audio id="audio-element" src="track1.mp3"></audio>
+                    </div>
+                </div>
+            </section>
+
+            <section class="versions">
+                <h3 class="section-title">Версии трека</h3>
+                <ul class="playlist" id="playlist">
+                    <li class="playlist__item playlist__item--active" data-index="0" tabindex="0" role="button" aria-label="Играть основную версию">
+                        <span class="playlist__track-name">Основная версия</span>
+                        <span class="playlist__track-meta">3:25</span>
+                    </li>
+                    <li class="playlist__item" data-index="1" tabindex="0" role="button" aria-label="Играть версию 2.1">
+                        <span class="playlist__track-name">Золотая Осень v 2.1</span>
+                        <span class="playlist__track-meta">WAV Quality</span>
+                    </li>
+                    <li class="playlist__item" data-index="2" tabindex="0" role="button" aria-label="Играть Remix v11">
+                        <span class="playlist__track-name">Remix v11</span>
+                        <span class="playlist__track-meta">Atmospheric</span>
+                    </li>
+                    <li class="playlist__item" data-index="3" tabindex="0" role="button" aria-label="Играть ремастер версию">
+                        <span class="playlist__track-name">Осень. Сказочный чертог (Remastered)</span>
+                        <span class="playlist__track-meta">High-End</span>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="about">
+                <h3 class="section-title">О релизе</h3>
+                <div class="about__content">
+                    <p><strong>"Осень. Сказочный чертог"</strong> — это музыкальное прочтение одного из самых живописных стихотворений Бориса Пастернака. В рамках альбома «Электролес», артист ShrUmi DjAga исследует грань между классической поэзией и современным электронным ландшафтом.</p>
+                    <p>Представленные версии демонстрируют эволюцию звука: от мягкого эмбиента до динамичных ремиксов, сохраняя при этом хрупкую атмосферу "осени, сказочного чертога, открытого для обзора".</p>
+                </div>
+            </section>
+
+            <section class="lyrics">
+                <h3 class="section-title">Текст</h3>
+                <div class="lyrics__scroll">
+                    <pre class="lyrics__text">
+Осень. Сказочный чертог,
+Всем открытый для обзора.
+Просеки лесных дорог,
+Заглядевшихся в озера.
+
+Как на выставке картин:
+Залы, залы, залы, залы
+Вязов, ясеней, осин
+В позолоте небывалой.
+
+Липовый обруч золотой —
+Как венец на новобрачной.
+Лик березы — под фатой
+Подвенечной и прозрачной.
+
+Погребенная земля
+Под листвой в канавах, ямах.
+В желтых кленах флигеля,
+Словно в золоченых рамах.
+
+Где деревья в сентябре
+На заре стоят попарно,
+И закат на их коре
+Оставляет след янтарный.
+
+Где нельзя ступить в овраг,
+Чтоб не стало всем известно:
+Так бушует, что ни шаг,
+Под ногами лист древесный.
+
+Где звучит в конце аллей
+Эхо у крутого спуска
+И зари вишневый клей
+Застывает в виде сгустка.
+
+Осень. Древний уголок
+Старых книг, одежд, оружья,
+Где сокровищ каталог
+Перелистывает стужа.
+                    </pre>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="container">
+                <div class="socials">
+                    <a href="#" class="socials__link" aria-label="Spotify">Spotify</a>
+                    <a href="#" class="socials__link" aria-label="Apple Music">Apple Music</a>
+                    <a href="#" class="socials__link" aria-label="YouTube">YouTube</a>
+                </div>
+                <p class="footer__copy">&copy; 2026 ShrUmi DjAga. Альбом «Электролес».</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
