@@ -78,7 +78,7 @@
         "@type": "ItemList",
         "@id": "https://shrumi.github.io/#portfolio-list",
         "name": "Портфолио",
-        "numberOfItems": 4,
+        "numberOfItems": 5,
         "itemListOrder": "https://schema.org/ItemListOrderAscending",
         "itemListElement": [
           {
@@ -128,6 +128,18 @@
               "applicationCategory": "BusinessApplication",
               "operatingSystem": "Windows 10/11",
               "downloadUrl": "https://github.com/Shrumi/photon-calculator/releases/download/v1.0.0-demo/PhotonCalcDemo.exe",
+              "creator": { "@id": "https://shrumi.github.io/#person" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "CreativeWork",
+              "name": "«Bossa-Nova»",
+              "url": "https://shrumi.github.io/Bossa-Nova/",
+              "description": "Промо-страница сингла ShrUmi DjAga в жанре босса-нова: две мастер-версии трека, плеер и обложка на одной странице.",
+              "inLanguage": "ru-RU",
               "creator": { "@id": "https://shrumi.github.io/#person" }
             }
           }
@@ -243,6 +255,18 @@
     <p class="hero__resume">Резюме: <a href="https://volgograd.hh.ru/resume/5ccfcb19ff0da6af110039ed1f357378524250" target="_blank" rel="noopener">Специалист по работе с системами искусственного интеллекта</a> на hh.ru</p>
   </header>
 
+  <!-- ===== Баннер сингла ShrUmi DjAga — Bossa-Nova ===== -->
+  <div class="container">
+    <a class="single-banner" href="Bossa-Nova/" aria-label="Сингл ShrUmi DjAga — Bossa-Nova: открыть страницу сингла">
+      <img class="single-banner__cover" src="Bossa-Nova/cover.jpg" alt="Обложка сингла Bossa-Nova" width="56" height="56" loading="lazy">
+      <span class="single-banner__text">
+        <span class="single-banner__title">ShrUmi DjAga — Bossa-Nova</span>
+        <span class="single-banner__note">новый сингл в жанре босса-нова · две мастер-версии · слушать онлайн</span>
+      </span>
+      <span class="single-banner__cta">Слушать →</span>
+    </a>
+  </div>
+
   <!-- ===== ОСНОВНОЙ КОНТЕНТ ===== -->
   <main class="container">
 
@@ -347,6 +371,22 @@
           <meta itemprop="operatingSystem" content="Windows 10/11">
           <meta itemprop="applicationCategory" content="BusinessApplication">
           <link itemprop="downloadUrl" href="https://github.com/Shrumi/photon-calculator/releases/download/v1.0.0-demo/PhotonCalcDemo.exe">
+        </article>
+
+        <article class="work-card work-card--showcase" itemscope itemtype="https://schema.org/CreativeWork">
+          <h3 class="work-card__title">
+            <a class="work-card__link" href="https://shrumi.github.io/Bossa-Nova/" target="_blank" rel="noopener" itemprop="url">
+              «Bossa-Nova»
+            </a>
+          </h3>
+          <p class="work-card__row" itemprop="description">Промо-страница сингла нейромузыканта ShrUmi DjAga в жанре босса-нова: спокойный грув и настроение ночного морского берега. Две мастер-версии трека — Master и Light Master.</p>
+          <p class="work-card__row work-card__row--result">
+            <span class="work-card__label">Результат</span>
+            Обложка, плеер с двумя версиями и питч для площадок — на одной странице.
+          </p>
+          <p class="work-card__cta-row">
+            <a class="work-card__link work-card__link--cta" href="https://shrumi.github.io/Bossa-Nova/" target="_blank" rel="noopener">Смотреть страницу сингла →</a>
+          </p>
         </article>
 
       </div>

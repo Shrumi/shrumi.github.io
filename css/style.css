@@ -411,6 +411,63 @@ body {
 }
 
 /* ============================================================
+   7a. БАННЕР СИНГЛА ShrUmi DjAga — Bossa-Nova
+   ============================================================ */
+.single-banner {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0 0 2rem;
+  padding: 0.9rem 1.25rem;
+  border-radius: 12px;
+  border: 1px solid rgba(124, 58, 237, 0.45);
+  background: linear-gradient(90deg, rgba(16, 185, 129, 0.12), rgba(124, 58, 237, 0.18));
+  text-decoration: none;
+  transition: filter 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
+}
+
+.single-banner:hover {
+  filter: brightness(1.25);
+  transform: translateY(-2px);
+  border-color: var(--color-violet-light);
+}
+
+.single-banner__cover {
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+  border-radius: 8px;
+  object-fit: cover;
+  box-shadow: 0 0 16px rgba(124, 58, 237, 0.35);
+}
+
+.single-banner__text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+}
+
+.single-banner__title {
+  color: var(--color-text);
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+
+.single-banner__note {
+  color: var(--color-muted);
+  font-size: 0.85rem;
+}
+
+.single-banner__cta {
+  margin-left: auto;
+  flex-shrink: 0;
+  color: var(--color-green);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* ============================================================
    8. КНОПКА-ГРАДИЕНТ (базовый блок; модификатор --ghost выше)
    ============================================================ */
 .button {
