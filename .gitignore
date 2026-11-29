@@ -6,3 +6,4 @@ doc/
 # Служебные файлы Cowork/Code — не для репозитория сайта
 .opencode/
 opencode.jsonc
+Changes.md
