@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShrUmi DjAga — Не стареет твоя красота | Песня ко Дню матери</title>
+    <meta name="description" content="Промо-страница сингла ShrUmi DjAga «Не стареет твоя красота» на стихи Александра Твардовского — песня ко Дню матери: плеер, полный текст и ссылка на Яндекс Музыку.">
+    <meta name="keywords" content="Не стареет твоя красота, Александр Твардовский, стихотворение Твардовского, ShrUmi DjAga, песня ко Дню матери, песня о маме, нейромузыка, песня на стихи, промо-страница, лендинг">
+    <meta name="author" content="ShrUmi DjAga">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://shrumi.github.io/Krasota/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="music.song">
+    <meta property="og:site_name" content="ShrUmi DjAga">
+    <meta property="og:title" content="ShrUmi DjAga — Не стареет твоя красота">
+    <meta property="og:description" content="Песня ко Дню матери на стихи Александра Твардовского: плеер, полный текст и ссылка на Яндекс Музыку.">
+    <meta property="og:image" content="https://shrumi.github.io/Krasota/assets/cover.jpg">
+    <meta property="og:locale" content="ru_RU">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ShrUmi DjAga — Не стареет твоя красота">
+    <meta name="twitter:description" content="Песня ко Дню матери на стихи Александра Твардовского.">
+    <meta name="twitter:image" content="https://shrumi.github.io/Krasota/assets/cover.jpg">
+
+    <!-- Schema.org: музыкальная запись -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MusicRecording",
+      "name": "Не стареет твоя красота",
+      "description": "Песня ShrUmi DjAga ко Дню матери на стихи Александра Твардовского.",
+      "inLanguage": "ru-RU",
+      "image": "assets/cover.jpg",
+      "byArtist": { "@type": "MusicGroup", "name": "ShrUmi DjAga" },
+      "lyrics": { "@type": "CreativeWork", "author": { "@type": "Person", "name": "Александр Твардовский" } },
+      "sameAs": "https://music.yandex.ru/album/42077360/track/151359222"
+    }
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preload" as="image" href="assets/cover.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:ital,wght@0,300..700;1,300..700&family=Jost:ital,wght@0,300..600;1,300..500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="page-background" aria-hidden="true"></div>
+    <div class="petals" id="petals" aria-hidden="true"></div>
+
+    <div class="app">
+        <header class="header">
+            <div class="container">
+                <h1 class="header__artist">ShrUmi DjAga</h1>
+            </div>
+        </header>
+
+        <main class="main container">
+            <section class="hero">
+                <a class="artist-badge" href="https://band.link/shrumi_djaga" target="_blank" rel="noopener" aria-label="ShrUmi DjAga на band.link">
+                    <span class="artist-badge__mark" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.7-9.3-9A5.3 5.3 0 0 1 12 6.2 5.3 5.3 0 0 1 21.3 12C19.5 16.3 12 21 12 21z"/></svg>
+                    </span>
+                    <span class="artist-badge__link">band.link/shrumi_djaga</span>
+                </a>
+
+                <div class="hero__cover-wrapper">
+                    <img src="assets/cover.jpg" alt="Обложка — ShrUmi DjAga «Не стареет твоя красота»" class="hero__cover" loading="eager" width="500" height="500">
+                    <span class="hero__cover-ring" aria-hidden="true"></span>
+                </div>
+
+                <div class="hero__content">
+                    <p class="hero__eyebrow">Ко Дню матери</p>
+                    <h2 class="hero__title">Не стареет<br>твоя красота</h2>
+                    <p class="hero__subtitle">на стихи Александра Твардовского</p>
+
+                    <div class="main-player" id="main-player">
+                        <div class="main-player__info">
+                            <span class="main-player__label">Слушать</span>
+                            <span class="main-player__current-track" id="current-track-name">Не стареет твоя красота (Master)</span>
+                        </div>
+                        <div class="main-player__controls">
+                            <button class="player-btn player-btn--play" id="play-pause-btn" aria-label="Воспроизвести">
+                                <svg viewBox="0 0 24 24" class="icon-play"><path d="M8 5v14l11-7z"/></svg>
+                                <svg viewBox="0 0 24 24" class="icon-pause"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+                            </button>
+                            <div class="progress-bar" id="progress-container" role="slider" tabindex="0" aria-label="Перемотка" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                                <div class="progress-bar__fill" id="progress-fill"></div>
+                            </div>
+                            <span class="main-player__time" id="time-display">0:00 / 3:19</span>
+                            <div class="volume-control">
+                                <button class="volume-btn" id="volume-btn" aria-label="Звук">
+                                    <svg viewBox="0 0 24 24" class="icon-volume"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
+                                </button>
+                                <input type="range" class="volume-slider" id="volume-slider" min="0" max="1" step="0.05" value="0.15" aria-label="Громкость">
+                            </div>
+                        </div>
+                        <audio id="audio-element" preload="metadata" src="track1.mp3"></audio>
+                    </div>
+
+                    <div class="hero__actions">
+                        <a class="btn btn--primary" href="https://music.yandex.ru/album/42077360/track/151359222?utm_source=web&amp;utm_medium=copy_link" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v10.6a4 4 0 1 0 2 3.4V7h4V3h-6z"/></svg>
+                            Слушать в Яндекс Музыке
+                        </a>
+                        <a class="btn btn--ghost" href="#lyrics">Текст песни</a>
+                        <a class="btn btn--ghost" href="akkordy.pdf" download>
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19h14v2H5v-2zm7-14v9.2l3.4-3.4 1.4 1.4L12 17.4 7.2 12.2l1.4-1.4L12 14.2V5z"/></svg>
+                            Аккорды · PDF
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="about">
+                <div class="about__banner" aria-hidden="true"></div>
+                <div class="about__inner">
+                    <h3 class="section-title">О песне</h3>
+                    <div class="about__content">
+                        <p><strong>«Не стареет твоя красота»</strong> — песня ShrUmi DjAga на стихи Александра Твардовского, записанная ко Дню матери. Это тихое признание в благодарности женщине, которая выросла «на жёсткой земле», но сохранила и глаза, и голос, и способность петь.</p>
+                        <p>В песне — поле, рожь, которая «расступается, кланяясь», молодая берёза и женский голос в поле, без которого «будто песня не та». Светлая, пастельная аранжировка держит интонацию народной песни и остаётся разговором с мамой.</p>
+                    </div>
+                    <ul class="facts">
+                        <li><span>Артист</span><strong>ShrUmi DjAga</strong></li>
+                        <li><span>Стихи</span><strong>Александр Твардовский</strong></li>
+                        <li><span>Повод</span><strong>День матери</strong></li>
+                        <li><span>Длительность</span><strong>3:19</strong></li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="lyrics" id="lyrics">
+                <h3 class="section-title">Текст</h3>
+                <p class="lyrics__meta">
+                    <span class="lyrics__key">Тональность <strong>ре минор · Gm</strong></span>
+                    <span class="lyrics__chords">Аккорды: Gm · Cm · Dm · Eb · Bb · F · D7</span>
+                    <a class="lyrics__pdf" href="akkordy.pdf" download>Скачать сетку в PDF</a>
+                </p>
+                <div class="lyrics__scroll">
+                    <div class="lyrics__text" id="lyrics-body">
+                        <div class="lyric-stanza">
+                            <div class="lyric-line"><span class="lyric-line__chord">Bb</span><span class="lyric-line__text">Не стареет твоя красота,</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Cm</span><span class="lyric-line__text">Разгорается только сильнее.</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Dm</span><span class="lyric-line__text">Пролетит неслышно над ней</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Eb</span><span class="lyric-line__text">Словно легкие птицы, лета.</span></div>
+                        </div>
+                        <div class="lyric-stanza">
+                            <div class="lyric-line"><span class="lyric-line__chord">Eb</span><span class="lyric-line__text">Не стареет твоя красота.</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Gm</span><span class="lyric-line__text">А росла ты на жёсткой земле,</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Cm</span><span class="lyric-line__text">У людей, не в родимой семье,</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Gm</span><span class="lyric-line__text">На хлебах, на тычках, сирота.</span></div>
+                        </div>
+                        <div class="lyric-stanza">
+                            <div class="lyric-line"><span class="lyric-line__chord">D7</span><span class="lyric-line__text">Не стареет твоя красота.</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Gm</span><span class="lyric-line__text">И глаза не померкли от слёз</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Gm</span><span class="lyric-line__text">И копна темно-русых волос</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Cm</span><span class="lyric-line__text">У тебя тяжела и густа.</span></div>
+                        </div>
+                        <div class="lyric-stanza">
+                            <div class="lyric-line"><span class="lyric-line__chord">D7</span><span class="lyric-line__text">Все ты горькие муки прошла,</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Gm</span><span class="lyric-line__text">Все ты вынесла беды свои.</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Cm</span><span class="lyric-line__text">И живёшь и поёшь, весела</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Eb</span><span class="lyric-line__text">(Не стареет твоя красота —)</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Gm</span><span class="lyric-line__text">От большой, от хорошей любви.</span></div>
+                        </div>
+                        <div class="lyric-stanza">
+                            <div class="lyric-line"><span class="lyric-line__chord">Bb</span><span class="lyric-line__text">На своих ты посмотришь ребят,</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Bb</span><span class="lyric-line__text">Радость матери нежной проста:</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Eb</span><span class="lyric-line__text">Все в тебя, все красавцы стоят,</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Gm</span><span class="lyric-line__text">Как один, как орехи с куста.</span></div>
+                        </div>
+                        <div class="lyric-stanza">
+                            <div class="lyric-line"><span class="lyric-line__chord">Bb</span><span class="lyric-line__text">Честь великая рядом с тобой</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Eb</span><span class="lyric-line__text">В поле девушке стать молодой.</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Gm</span><span class="lyric-line__text">Всюду славят тебя неспроста, —</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Cm</span><span class="lyric-line__text">Не стареет твоя красота.</span></div>
+                        </div>
+                        <div class="lyric-stanza">
+                            <div class="lyric-line"><span class="lyric-line__chord">Gm</span><span class="lyric-line__text">Ты идёшь по земле молодой —</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Eb</span><span class="lyric-line__text">Зеленеет трава за тобой.</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Eb</span><span class="lyric-line__text">По полям, по дорогам идёшь —</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Cm</span><span class="lyric-line__text">Расступается, кланяясь, рожь.</span></div>
+                        </div>
+                        <div class="lyric-stanza">
+                            <div class="lyric-line"><span class="lyric-line__chord">Cm</span><span class="lyric-line__text">Молодая берёза в лесу</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">D7</span><span class="lyric-line__text">Поднялась, и ровна и бела.</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Gm</span><span class="lyric-line__text">На твою она глядя красу,</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Cm</span><span class="lyric-line__text">Горделиво и вольно росла.</span></div>
+                        </div>
+                        <div class="lyric-stanza">
+                            <div class="lyric-line"><span class="lyric-line__chord">Bb</span><span class="lyric-line__text">Не стареет твоя красота.</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Gm</span><span class="lyric-line__text">Слышно ль, женщины в поле поют, —</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Cm</span><span class="lyric-line__text">Голос памятный все узнают —</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Gm</span><span class="lyric-line__text">Без него будто песня не та.</span></div>
+                        </div>
+                        <div class="lyric-stanza">
+                            <div class="lyric-line"><span class="lyric-line__chord">Gm</span><span class="lyric-line__text">Окна все пооткроют дома,</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Cm</span><span class="lyric-line__text">Стихнет листьев шумливая дрожь.</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">Bb</span><span class="lyric-line__text">Ты поёшь! Потому так поёшь,</span></div>
+                            <div class="lyric-line"><span class="lyric-line__chord">D7</span><span class="lyric-line__text">Что ты песня сама.</span></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="greeting">
+                <div class="greeting__card">
+                    <svg class="greeting__flower" viewBox="0 0 64 64" aria-hidden="true">
+                        <g class="petal"><ellipse cx="32" cy="16" rx="7" ry="12"/></g>
+                        <g class="petal" transform="rotate(72 32 32)"><ellipse cx="32" cy="16" rx="7" ry="12"/></g>
+                        <g class="petal" transform="rotate(144 32 32)"><ellipse cx="32" cy="16" rx="7" ry="12"/></g>
+                        <g class="petal" transform="rotate(216 32 32)"><ellipse cx="32" cy="16" rx="7" ry="12"/></g>
+                        <g class="petal" transform="rotate(288 32 32)"><ellipse cx="32" cy="16" rx="7" ry="12"/></g>
+                        <circle class="core" cx="32" cy="32" r="6"/>
+                    </svg>
+                    <p class="greeting__text">Маме — в этот День матери. Пусть песня спётся за вас.</p>
+                    <a class="btn btn--primary" href="https://music.yandex.ru/album/42077360/track/151359222?utm_source=web&amp;utm_medium=copy_link" target="_blank" rel="noopener">Включить маме</a>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="container">
+                <div class="socials">
+                    <a href="https://music.yandex.ru/album/42077360/track/151359222?utm_source=web&amp;utm_medium=copy_link" class="socials__link" target="_blank" rel="noopener">Яндекс Музыка</a>
+                    <a href="https://band.link/shrumi_djaga" class="socials__link" target="_blank" rel="noopener">band.link</a>
+                </div>
+                <p class="footer__copy">&copy; 2026 ShrUmi DjAga · стихи Александра Твардовского</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
