@@ -84,7 +84,6 @@ body {
     font-family: var(--font-head);
     font-weight: 300;
     letter-spacing: 6px;
-    text-transform: uppercase;
     font-size: 0.85rem;
     color: var(--paper-dark);
     margin-bottom: 14px;
@@ -98,7 +97,6 @@ body {
     flex-wrap: wrap;
     gap: 0 18px;
     line-height: 0.95;
-    text-transform: uppercase;
 }
 
 .logo__word {
@@ -418,7 +416,6 @@ body {
     font-family: var(--font-head);
     font-size: 0.74rem;
     letter-spacing: 2px;
-    text-transform: uppercase;
     color: var(--paper-dark);
     margin-bottom: 18px;
 }

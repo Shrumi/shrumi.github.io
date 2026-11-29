@@ -468,6 +468,53 @@ body {
 }
 
 /* ============================================================
+   7b. КАРТОЧКА «ЕЩЁ ПЕСНИ АВТОРА» — маленькие кнопки-обложки
+   ============================================================ */
+.work-card--songs .song-tiles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 0.75rem;
+}
+
+.song-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  width: 120px;
+  padding: 0.5rem;
+  border-radius: 12px;
+  border: 1px solid rgba(124, 58, 237, 0.45);
+  background: linear-gradient(160deg, rgba(16, 185, 129, 0.12), rgba(124, 58, 237, 0.18));
+  text-decoration: none;
+  transition: filter 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
+}
+
+.song-tile:hover {
+  filter: brightness(1.25);
+  transform: translateY(-2px);
+  border-color: var(--color-violet-light);
+}
+
+.song-tile__cover {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  border-radius: 8px;
+  object-fit: cover;
+  box-shadow: 0 0 16px rgba(124, 58, 237, 0.35);
+}
+
+.song-tile__title {
+  color: var(--color-text);
+  font-weight: 600;
+  font-size: 0.82rem;
+  line-height: 1.25;
+  text-align: center;
+}
+
+/* ============================================================
    8. КНОПКА-ГРАДИЕНТ (базовый блок; модификатор --ghost выше)
    ============================================================ */
 .button {
