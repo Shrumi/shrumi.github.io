@@ -311,6 +311,21 @@ body {
 }
 .bandlink:hover { color: #ffe9a8; border-color: #ffe9a8; }
 
+.lyrics__pdf {
+    display: inline-block;
+    margin-top: 18px;
+    font-family: var(--font-head);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 0.82rem;
+    color: var(--brass);
+    text-decoration: none;
+    border: 1px solid rgba(201,162,39,0.4);
+    padding: 8px 16px;
+    transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+}
+.lyrics__pdf:hover { color: #1a1206; background: var(--brass); border-color: var(--brass); }
+
 /* ---------- Стороны А/Б ---------- */
 .section-title, .side__head {
     font-family: var(--font-head);
