@@ -1,6 +1,7 @@
 const tracks = [
     { name: "Bossa-Nova (Master)", src: "track1.mp3", duration: "4:24" },
-    { name: "Bossa-Nova (Light Master)", src: "track2.mp3", duration: "4:20" }
+    { name: "Bossa-Nova (Light Master)", src: "track2.mp3", duration: "4:20" },
+    { name: "Босса-Нова", src: "track3.mp3", duration: "4:24" }
 ];
 
 const audio = document.getElementById('audio-element');
