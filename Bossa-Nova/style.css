@@ -378,6 +378,19 @@ body {
     font-size: 1.05rem;
 }
 
+.chord-link {
+    color: #f7e9a0;
+    text-decoration: none;
+    border-bottom: 1px dotted rgba(247, 233, 160, 0.5);
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.chord-link:hover,
+.chord-link:focus {
+    color: #fff3c4;
+    border-bottom-color: #fff3c4;
+}
+
 .lyrics__scroll {
     background: var(--color-surface);
     padding: 40px;
