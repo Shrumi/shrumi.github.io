@@ -1,20 +1,19 @@
 /* ============================================================
-   Пастернак · Хэви-Метл — обложка винила советского метала
-   Эстетика конвертов МП «Мелодия», сер. 1980-х (Ария / Мастер /
-   Чёрный обелиск): состаренная бумага, латунь, сталь, кровь.
+   Пастернак · Хэви-Метл — «Тёмная сцена»
+   Почти чёрный зал, янтарный софит, стальные блики,
+   виниловые дорожки. Свет один — он на слове.
    ============================================================ */
 :root {
-    --paper: #d9c9a3;
-    --paper-dark: #c3ad7f;
-    --ink: #1a1410;
-    --ink-soft: #3a2e22;
-    --blood: #8e1414;
-    --blood-bright: #c0201f;
-    --brass: #c9a227;
-    --brass-deep: #8a6a1e;
+    --stage: #0b0b0d;
+    --panel: #131318;
+    --panel-line: #26262c;
+    --amber: #ff8f00;
+    --amber-bright: #ffb300;
+    --amber-deep: #8a5a00;
     --steel: #b9bcc2;
     --steel-deep: #5c6068;
-    --vinyl: #0c0a08;
+    --paper: #e8e6e0;
+    --paper-dark: #9aa0a8;
     --font-logo: 'Russo One', Impact, sans-serif;
     --font-head: 'Oswald', 'Arial Narrow', sans-serif;
     --font-body: 'PT Serif', Georgia, serif;
@@ -25,7 +24,7 @@
 html { scroll-behavior: smooth; }
 
 body {
-    background-color: var(--vinyl);
+    background-color: var(--stage);
     color: var(--paper);
     font-family: var(--font-body);
     line-height: 1.65;
@@ -33,20 +32,19 @@ body {
     position: relative;
 }
 
-/* Зерно старой бумаги поверх всего фона */
-.paper-grain {
+/* Янтарный софит сверху + лёгкая дымка зала */
+.stage-haze {
     position: fixed;
     inset: 0;
     z-index: -2;
-    background-color: #14100b;
+    background-color: var(--stage);
     background-image:
-        radial-gradient(circle at 20% 15%, rgba(142,20,20,0.10), transparent 45%),
-        radial-gradient(circle at 85% 80%, rgba(201,162,39,0.08), transparent 40%),
-        repeating-linear-gradient(0deg, rgba(0,0,0,0.18) 0 1px, transparent 1px 3px),
-        repeating-linear-gradient(90deg, rgba(255,255,255,0.015) 0 1px, transparent 1px 4px);
+        radial-gradient(ellipse 60% 45% at 50% -10%, rgba(255,143,0,0.14), transparent 70%),
+        radial-gradient(ellipse 40% 30% at 85% 100%, rgba(185,188,194,0.05), transparent 70%),
+        repeating-linear-gradient(0deg, rgba(0,0,0,0.22) 0 1px, transparent 1px 3px);
 }
 
-/* Виньетка — потемнение к краям, как у потёртого конверта */
+/* Виньетка — зал темнеет к краям */
 .vignette {
     position: fixed;
     inset: 0;
@@ -57,8 +55,10 @@ body {
 
 .container { max-width: 1040px; margin: 0 auto; padding: 0 22px; }
 
-/* ---------- Верхняя плашка конверта ---------- */
-.sleeve-strip {
+:focus-visible { outline: 2px solid var(--amber-bright); outline-offset: 2px; }
+
+/* ---------- Верхняя строка: кто на сцене ---------- */
+.stage-strip {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
@@ -71,11 +71,11 @@ body {
     font-size: 0.72rem;
     letter-spacing: 2px;
     text-transform: uppercase;
-    color: var(--brass);
-    border-bottom: 1px dashed rgba(201,162,39,0.4);
+    color: var(--paper-dark);
+    border-bottom: 1px dashed rgba(255,143,0,0.4);
 }
-.sleeve-strip__cat { color: var(--steel); }
-.sleeve-strip__year { color: var(--blood-bright); }
+.stage-strip__name { color: var(--amber); text-shadow: 0 0 12px rgba(255,143,0,0.5); }
+.stage-strip__year { color: var(--steel); }
 
 /* ---------- Шапка / логотип ---------- */
 .header { padding: 54px 0 30px; text-align: center; }
@@ -85,8 +85,14 @@ body {
     font-weight: 300;
     letter-spacing: 6px;
     font-size: 0.85rem;
+    text-transform: uppercase;
     color: var(--paper-dark);
     margin-bottom: 14px;
+}
+.header__kicker strong {
+    color: var(--amber);
+    font-weight: 700;
+    text-shadow: 0 0 14px rgba(255,143,0,0.55);
 }
 
 .logo {
@@ -111,17 +117,17 @@ body {
     filter: drop-shadow(0 2px 0 #000) drop-shadow(0 0 14px rgba(185,188,194,0.35));
 }
 
-.logo__word--blood {
-    background: linear-gradient(180deg,#ff6a5a 0%,#c0201f 45%,#5e0d0d 60%,#e23b34 100%);
+.logo__word--amber {
+    background: linear-gradient(180deg,#ffd54f 0%,#ff8f00 45%,#7a4400 60%,#ffb300 100%);
     -webkit-background-clip: text; background-clip: text;
     -webkit-text-fill-color: transparent; color: transparent;
-    filter: drop-shadow(0 2px 0 #000) drop-shadow(0 0 16px rgba(192,32,31,0.45));
+    filter: drop-shadow(0 2px 0 #000) drop-shadow(0 0 18px rgba(255,143,0,0.5));
 }
 
 .logo__bolt {
     font-size: clamp(1.6rem, 5vw, 3rem);
-    color: var(--brass);
-    text-shadow: 0 0 18px rgba(201,162,39,0.7);
+    color: var(--amber-bright);
+    text-shadow: 0 0 18px rgba(255,143,0,0.8);
     transform: rotate(8deg);
 }
 
@@ -144,20 +150,19 @@ body {
 }
 @media (min-width: 860px) { .hero { grid-template-columns: 0.95fr 1.05fr; gap: 56px; } }
 
-/* Обложка в гербовой рамке */
-.cover { position: relative; }
+/* Обложка в стальной рамке с янтарным свечением */
+.cover { position: relative; min-width: 0; }
 .cover__frame {
     position: relative;
-    padding: 14px;
-    background:
-        linear-gradient(135deg,#e8c766,#8a6a1e 40%,#d4af37 70%,#6e5316);
+    padding: 12px;
+    background: linear-gradient(135deg,#3a3d42,#8f949b 40%,#26282c 70%,#6b7076);
     border-radius: 3px;
-    box-shadow: 0 24px 60px rgba(0,0,0,0.7), inset 0 0 0 2px rgba(0,0,0,0.4);
+    box-shadow: 0 24px 60px rgba(0,0,0,0.8), 0 0 34px rgba(255,143,0,0.18), inset 0 0 0 2px rgba(0,0,0,0.45);
 }
 .cover__frame::before {
     content: "";
-    position: absolute; inset: 6px;
-    border: 1px solid rgba(0,0,0,0.55);
+    position: absolute; inset: 5px;
+    border: 1px solid rgba(0,0,0,0.6);
     border-radius: 2px;
     pointer-events: none;
 }
@@ -178,29 +183,28 @@ body {
     font-size: clamp(1.8rem, 4.5vw, 2.8rem);
     text-transform: uppercase;
     letter-spacing: 1px;
-    color: var(--brass);
+    color: var(--amber);
     margin-bottom: 18px;
-    border-left: 5px solid var(--blood-bright);
+    border-left: 5px solid var(--amber);
     padding-left: 18px;
-    text-shadow: 0 2px 0 #000;
+    text-shadow: 0 0 18px rgba(255,143,0,0.35);
 }
 
 .hero__description {
     font-size: 1.08rem;
-    color: #d8cbaa;
+    color: #c9c9cf;
     margin-bottom: 30px;
 }
 .hero__description strong { color: #fff; }
-
-/* ---------- Плеер под катушечник ---------- */
+/* ---------- Плеер: тёмная панель, янтарный диск ---------- */
 .player {
     display: flex;
     align-items: stretch;
-    background: linear-gradient(180deg,#241d15,#15100b);
-    border: 1px solid #3a2e22;
-    border-top: 3px solid var(--brass);
+    background: linear-gradient(180deg,#17171d,#0d0d10);
+    border: 1px solid var(--panel-line);
+    border-top: 3px solid var(--amber);
     border-radius: 6px;
-    box-shadow: 0 14px 30px rgba(0,0,0,0.6), inset 0 1px 0 rgba(255,255,255,0.05);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.7), inset 0 1px 0 rgba(255,255,255,0.04);
     overflow: hidden;
 }
 
@@ -208,25 +212,26 @@ body {
     flex: 0 0 64px;
     display: grid;
     place-items: center;
-    background: radial-gradient(circle,#2c241a,#0c0a08);
-    border-right: 1px solid #3a2e22;
+    background: radial-gradient(circle,#1d1a14,#0b0b0d);
+    border-right: 1px solid var(--panel-line);
 }
 .player__reel span {
     width: 40px; height: 40px; border-radius: 50%;
     border: 3px solid var(--steel-deep);
     background:
-        conic-gradient(from 0deg, #2a2a2a 0 25%, #1a1a1a 0 50%, #2a2a2a 0 75%, #1a1a1a 0);
-    box-shadow: inset 0 0 0 4px #0c0a08, 0 0 0 2px #000;
+        conic-gradient(from 0deg, #2a2a2a 0 25%, #17171a 0 50%, #2a2a2a 0 75%, #17171a 0);
+    box-shadow: inset 0 0 0 4px #0b0b0d, 0 0 0 2px #000;
     position: relative;
 }
 .player__reel span::after {
     content: ""; position: absolute; inset: 14px; border-radius: 50%;
-    background: var(--brass);
+    background: var(--amber);
+    box-shadow: 0 0 10px rgba(255,143,0,0.7);
 }
 .player--playing .player__reel span { animation: spin 2.4s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
 
-.player__body { flex: 1; padding: 18px 20px; }
+.player__body { flex: 1; min-width: 0; padding: 18px 20px; }
 
 .player__track-info { margin-bottom: 14px; }
 .player__label {
@@ -234,7 +239,8 @@ body {
     font-family: var(--font-head);
     font-size: 0.62rem;
     letter-spacing: 3px;
-    color: var(--brass-deep);
+    text-transform: uppercase;
+    color: var(--amber-deep);
     margin-bottom: 2px;
 }
 .player__current-title {
@@ -246,33 +252,33 @@ body {
     letter-spacing: 0.5px;
 }
 
-.player__controls { display: flex; align-items: center; gap: 16px; }
+.player__controls { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
 
 .btn-play {
     flex: 0 0 auto;
     width: 50px; height: 50px;
-    border: 2px solid var(--brass);
+    border: 2px solid var(--amber);
     border-radius: 50%;
-    background: radial-gradient(circle at 35% 30%, #c0201f, #5e0d0d);
+    background: radial-gradient(circle at 35% 30%, #ffb300, #8a5a00);
     cursor: pointer;
     display: grid; place-items: center;
     transition: transform 0.15s ease, box-shadow 0.15s ease;
-    box-shadow: 0 0 0 3px rgba(0,0,0,0.5), 0 6px 14px rgba(0,0,0,0.5);
+    box-shadow: 0 0 0 3px rgba(0,0,0,0.5), 0 6px 14px rgba(0,0,0,0.6);
 }
-.btn-play:hover { transform: scale(1.06); box-shadow: 0 0 0 3px rgba(0,0,0,0.5), 0 0 18px rgba(192,32,31,0.6); }
-.btn-play svg { width: 26px; height: 26px; fill: #ffe9c7; }
+.btn-play:hover { transform: scale(1.06); box-shadow: 0 0 0 3px rgba(0,0,0,0.5), 0 0 20px rgba(255,143,0,0.65); }
+.btn-play svg { width: 26px; height: 26px; fill: #14100a; }
 .icon-pause { display: none; }
 .player--playing .icon-play { display: none; }
 .player--playing .icon-pause { display: block; }
 
 .progress {
-    flex: 1; height: 8px; background: #2c241a;
-    border: 1px solid #3a2e22; border-radius: 4px;
+    flex: 1; min-width: 120px; height: 8px; background: #1d1a14;
+    border: 1px solid var(--panel-line); border-radius: 4px;
     cursor: pointer; position: relative; overflow: hidden;
 }
 .progress__fill {
     position: absolute; inset: 0 auto 0 0; width: 0%;
-    background: linear-gradient(90deg, var(--brass-deep), var(--brass), #ffe9a8);
+    background: linear-gradient(90deg, var(--amber-deep), var(--amber), #ffd54f);
 }
 
 .player__time {
@@ -284,17 +290,18 @@ body {
     letter-spacing: 1px;
 }
 
+.volume { flex: 0 0 auto; }
 .volume__slider {
     width: 78px; height: 4px; -webkit-appearance: none; appearance: none;
-    background: #3a2e22; border-radius: 2px; outline: none; cursor: pointer;
+    background: var(--panel-line); border-radius: 2px; outline-offset: 4px; cursor: pointer;
 }
 .volume__slider::-webkit-slider-thumb {
     -webkit-appearance: none; width: 14px; height: 14px; border-radius: 50%;
-    background: var(--brass); border: 1px solid #000; cursor: pointer;
+    background: var(--amber); border: 1px solid #000; cursor: pointer;
 }
 .volume__slider::-moz-range-thumb {
     width: 14px; height: 14px; border-radius: 50%;
-    background: var(--brass); border: 1px solid #000; cursor: pointer;
+    background: var(--amber); border: 1px solid #000; cursor: pointer;
 }
 
 .bandlink {
@@ -304,12 +311,12 @@ body {
     letter-spacing: 2px;
     text-transform: uppercase;
     font-size: 0.82rem;
-    color: var(--brass);
+    color: var(--amber);
     text-decoration: none;
-    border-bottom: 1px solid rgba(201,162,39,0.4);
+    border-bottom: 1px solid rgba(255,143,0,0.4);
     transition: color 0.15s ease, border-color 0.15s ease;
 }
-.bandlink:hover { color: #ffe9a8; border-color: #ffe9a8; }
+.bandlink:hover { color: #ffd54f; border-color: #ffd54f; }
 
 .lyrics__pdf {
     display: inline-block;
@@ -318,13 +325,13 @@ body {
     letter-spacing: 2px;
     text-transform: uppercase;
     font-size: 0.82rem;
-    color: var(--brass);
+    color: var(--amber);
     text-decoration: none;
-    border: 1px solid rgba(201,162,39,0.4);
+    border: 1px solid rgba(255,143,0,0.4);
     padding: 8px 16px;
     transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
 }
-.lyrics__pdf:hover { color: #1a1206; background: var(--brass); border-color: var(--brass); }
+.lyrics__pdf:hover { color: #14100a; background: var(--amber); border-color: var(--amber); }
 
 /* ---------- Стороны А/Б ---------- */
 .section-title, .side__head {
@@ -332,19 +339,18 @@ body {
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 3px;
-    color: var(--blood-bright);
+    color: var(--amber);
     margin-bottom: 22px;
-    text-shadow: 0 2px 0 #000;
 }
-.section-title { font-size: 1.7rem; }
-.side__head { font-size: 1.2rem; color: var(--brass); }
+.section-title { font-size: 1.7rem; text-shadow: 0 0 16px rgba(255,143,0,0.3); }
+.side__head { font-size: 1.2rem; color: var(--steel); }
 
 .sides {
     display: grid;
     grid-template-columns: 1fr;
     gap: 36px;
     padding-top: 20px;
-    border-top: 1px dashed rgba(201,162,39,0.3);
+    border-top: 1px dashed rgba(255,143,0,0.25);
     margin-bottom: 70px;
 }
 @media (min-width: 720px) { .sides { grid-template-columns: 1.4fr 1fr; } }
@@ -358,22 +364,22 @@ body {
     gap: 14px;
     padding: 16px 18px;
     background: rgba(255,255,255,0.03);
-    border: 1px solid rgba(201,162,39,0.15);
+    border: 1px solid rgba(255,143,0,0.14);
     border-left: 3px solid transparent;
     cursor: pointer;
     transition: background 0.15s ease, border-color 0.15s ease;
 }
-.playlist__item:hover { background: rgba(192,32,31,0.10); }
+.playlist__item:hover { background: rgba(255,143,0,0.08); }
 .playlist__item--active {
-    background: rgba(142,20,20,0.18);
-    border-left-color: var(--blood-bright);
+    background: rgba(255,143,0,0.12);
+    border-left-color: var(--amber);
 }
 .playlist__number {
     font-family: var(--font-logo);
-    color: var(--brass);
+    color: var(--amber);
     font-size: 1.1rem;
 }
-.playlist__name { font-size: 1.05rem; color: #f3ead2; }
+.playlist__name { font-size: 1.05rem; color: #f0eee9; }
 .playlist__name em { color: var(--paper-dark); font-style: italic; font-size: 0.92em; }
 .playlist__meta {
     font-family: var(--font-head);
@@ -387,7 +393,7 @@ body {
 .about { margin-bottom: 60px; }
 .about__content {
     max-width: 760px;
-    color: #d8cbaa;
+    color: #c9c9cf;
     font-size: 1.05rem;
 }
 .about__content p + p { margin-top: 14px; }
@@ -400,10 +406,10 @@ body {
     font-style: italic;
     font-size: 1.5rem;
     line-height: 1.7;
-    color: #f3ead2;
+    color: #f0eee9;
     padding: 24px 28px;
-    border-left: 4px solid var(--brass);
-    background: linear-gradient(90deg, rgba(142,20,20,0.12), transparent);
+    border-left: 4px solid var(--amber);
+    background: linear-gradient(90deg, rgba(255,143,0,0.10), transparent);
     max-width: 640px;
 }
 .lyrics__author {
@@ -414,13 +420,13 @@ body {
     font-size: 0.85rem;
     letter-spacing: 2px;
     text-transform: uppercase;
-    color: var(--brass);
+    color: var(--amber);
 }
 
 /* ---------- Футер ---------- */
 .footer {
     padding: 50px 0 40px;
-    border-top: 1px solid #2a2018;
+    border-top: 1px solid #1d1d22;
     text-align: center;
 }
 .footer__stamp {
@@ -431,12 +437,13 @@ body {
     font-family: var(--font-head);
     font-size: 0.74rem;
     letter-spacing: 2px;
+    text-transform: uppercase;
     color: var(--paper-dark);
     margin-bottom: 18px;
 }
 .footer__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 28px; }
 .footer__links a {
-    color: var(--brass);
+    color: var(--amber);
     text-decoration: none;
     font-family: var(--font-head);
     font-size: 0.85rem;
@@ -444,9 +451,10 @@ body {
     text-transform: uppercase;
     transition: color 0.15s ease;
 }
-.footer__links a:hover { color: #ffe9a8; }
+.footer__links a:hover { color: #ffd54f; }
 
 @media (prefers-reduced-motion: reduce) {
     .player--playing .player__reel span { animation: none; }
     html { scroll-behavior: auto; }
+    .btn-play, .playlist__item, .bandlink, .lyrics__pdf, .footer__links a { transition: none; }
 }
