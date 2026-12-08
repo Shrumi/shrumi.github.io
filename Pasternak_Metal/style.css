@@ -458,3 +458,5 @@ body {
     html { scroll-behavior: auto; }
     .btn-play, .playlist__item, .bandlink, .lyrics__pdf, .footer__links a { transition: none; }
 }
+
+/* build: 2026-12-08 dark-stage release */
