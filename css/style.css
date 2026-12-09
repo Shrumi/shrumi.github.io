@@ -391,6 +391,14 @@ body {
   gap: 0.55rem;
 }
 
+/* CTA-строка карточки: ссылки столбиком, с расстоянием друг под другом */
+.work-card__cta-row {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.9rem;
+}
+
 .work-card__link--cta {
   color: var(--color-green);
   font-size: 0.95rem;
