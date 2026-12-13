@@ -321,6 +321,13 @@ body {
   background: rgba(255, 255, 255, 0.04);
   -webkit-backdrop-filter: blur(6px);
   backdrop-filter: blur(6px);
+  scroll-margin-top: 2rem;
+}
+
+/* Якорная навигация: подсветка карточки, открытой по адресной ссылке */
+.work-card:target {
+  border-color: var(--color-green);
+  box-shadow: 0 0 0 1px var(--color-green), 0 8px 32px rgba(52, 211, 153, 0.18);
 }
 
 .work-card__title {
