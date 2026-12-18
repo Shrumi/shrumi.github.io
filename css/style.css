@@ -655,8 +655,46 @@ body {
   .made-with-ai__char,
   .bg-art__star,
   .bg-art__cloud,
-  .hero__resume:hover {
+  .hero__resume:hover,
+  .hero__status::before {
     animation: none;
   }
   .bg-art { transform: none !important; }
+}
+
+/* ============================================================
+   12. HR-акцент и постоянная ссылка раздела
+   ============================================================ */
+
+/* Строка статуса «открыт к предложениям»: зелёная, с пульсирующей точкой */
+.hero__status {
+  color: var(--color-green);
+}
+
+.hero__status::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 0.5rem;
+  background: var(--color-green);
+  box-shadow: 0 0 8px var(--color-green);
+  vertical-align: middle;
+  animation: breathe 3.6s ease-in-out infinite;
+}
+
+/* Якорь постоянной ссылки на раздел «Портфолио»: появляется при
+   наведении на заголовок и при фокусе с клавиатуры */
+.portfolio__heading-anchor {
+  opacity: 0;
+  margin-left: 0.4rem;
+  color: var(--color-green);
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.portfolio__heading:hover .portfolio__heading-anchor,
+.portfolio__heading-anchor:focus-visible {
+  opacity: 1;
 }
