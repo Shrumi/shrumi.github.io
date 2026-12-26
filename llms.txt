@@ -20,10 +20,13 @@
 - AI-помощник по установке Windows — ассистент с собственной базой знаний (гибридный поиск BM25 + векторный, реранкер, ответ со ссылкой на источник). https://shrumi.github.io/portfolio/windows-ai-agent/
 - Калькулятор прайса фотосалона — Windows-приложение для администратора: поиск услуг по двум буквам, авторасчёт чека, отчёт по кассе смены. https://github.com/Shrumi/photon-calculator
 - «Четыре школы полного привода» — интерактивная HTML-презентация о системах полного привода 1995–2007. https://shrumi.github.io/portfolio/PolnyPrivod/
-- «Осень. Сказочный чертог» — промо-страница сингла нейромузыканта ShrUmi DjAga (Пастернак, альбом «Электролес»). https://shrumi.github.io/portfolio/Osen/
-- «Bossa-Nova» — промо-страница сингла в жанре босса-нова. https://shrumi.github.io/portfolio/Bossa-Nova/
-- «Не стареет твоя красота» — промо-страница сингла: плеер, текст, аккорды. https://shrumi.github.io/portfolio/Krasota/
-- «Пастернак Heavy-Metal» — промо-страница метал-прочтения Пастернака. https://shrumi.github.io/portfolio/Pasternak-Metal/
+
+## Музыка
+- Музыка ShrUmi DjAga — раздел-хаб с синглами нейромузыканта ShrUmi DjAga (авторский проект Дмитрия Скородько): обложки, жанры и переходы на промо-страницы. https://shrumi.github.io/music/
+- «Осень. Сказочный чертог» — промо-страница сингла (Пастернак, альбом «Электролес»): четыре версии, плеер, полный текст. https://shrumi.github.io/portfolio/Osen/
+- «Bossa-Nova» — промо-страница сингла в жанре босса-нова: мастер-версии, текст, аккорды. https://shrumi.github.io/portfolio/Bossa-Nova/
+- «Не стареет твоя красота» — промо-страница сингла ко Дню матери на стихи Твардовского: плеер, текст, аккорды. https://shrumi.github.io/portfolio/Krasota/
+- «Пастернак Heavy-Metal» — промо-страница метал-прочтения Пастернака: три версии, текст, аккорды. https://shrumi.github.io/portfolio/Pasternak-Metal/
 
 ## Контакты
 - Почта: shrumi@yandex.ru

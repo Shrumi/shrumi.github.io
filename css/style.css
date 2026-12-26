@@ -698,3 +698,30 @@ body {
 .portfolio__heading-anchor:focus-visible {
   opacity: 1;
 }
+
+/* ============================================================
+   13. Ссылка на раздел «Музыка ShrUmi DjAga»: «М» в левом
+   углу подвала (бледно-жёлтая). Элемент стоит ВНЕ
+   aria-hidden-подвала, чтобы оставаться доступной скринридерам
+   ============================================================ */
+.music-corner {
+  position: fixed;
+  left: 1rem;
+  bottom: 0.75rem;
+  z-index: 2;
+  padding: 0.3rem 0.55rem; /* целик покрупнее для касания */
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #f2eca3; /* бледно-жёлтый */
+  text-decoration: none;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8), 0 0 6px rgba(0, 0, 0, 0.5);
+}
+
+.music-corner:hover,
+.music-corner:focus-visible {
+  color: #fff3b0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

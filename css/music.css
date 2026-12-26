@@ -1,0 +1,219 @@
+/* ============================================================
+   РАЗДЕЛ «Музыка ShrUmi DjAga» — /music/
+   Опирается на токены, .container и @keyframes sheen из css/style.css.
+   Палитра наследует сайт (тёмный фон, зелёный/фиолетовый),
+   музыкальный акцент — тёплое золото: та же линия, что и
+   бледно-жёлтая «М» в углу подвала на Главной.
+   Методология имён — БЭМ.
+   ============================================================ */
+
+/* ---------- Шапка раздела ---------- */
+/* Фон раздела: те же глубина и тон, что и на Главной,
+   плюс тёплое золотое свечение — отсылка к «М» в подвале. */
+body.music-page {
+  background:
+    radial-gradient(900px 600px at 85% -10%, rgba(233, 185, 73, 0.07), transparent 60%),
+    radial-gradient(800px 600px at 10% 110%, rgba(167, 139, 250, 0.08), transparent 60%),
+    var(--color-bg);
+  background-attachment: fixed;
+}
+
+.music-hero {
+  padding: calc(var(--space-section) * 0.7) 0 3rem;
+}
+
+.music-back {
+  display: inline-block;
+  margin-bottom: 2.25rem;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.music-back:hover,
+.music-back:focus-visible {
+  color: var(--color-green);
+}
+
+.music-hero__title {
+  font-size: clamp(2.4rem, 8vw, 4.6rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  background: linear-gradient(100deg, #f5d78e 0%, #e9b949 28%, var(--color-green) 62%, var(--color-violet-light) 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: sheen 6s linear infinite;
+}
+
+.music-hero__subtitle {
+  margin-top: 1.25rem;
+  font-size: clamp(1.05rem, 3vw, 1.35rem);
+  color: var(--color-muted);
+  max-width: 46ch;
+}
+
+/* Бейдж band.link: аватар артиста + подпись */
+.music-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 2rem;
+  padding: 0.55rem 1.1rem 0.55rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid rgba(233, 185, 73, 0.4);
+  background: rgba(233, 185, 73, 0.08);
+  text-decoration: none;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.music-badge:hover,
+.music-badge:focus-visible {
+  border-color: #e9b949;
+  background: rgba(233, 185, 73, 0.14);
+}
+
+.music-badge__avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.music-badge__label {
+  color: #f2eca3;
+  font-size: 0.9rem;
+  letter-spacing: 0.02em;
+}
+
+/* ---------- Синглы ---------- */
+.music-singles {
+  padding: 2rem 0 1rem;
+}
+
+.music-heading {
+  font-size: clamp(1.9rem, 5vw, 2.8rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--color-text);
+}
+
+.music-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  margin-top: 2.5rem;
+}
+
+.music-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  border: 1px solid rgba(233, 185, 73, 0.25);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.04);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.music-card:hover {
+  border-color: rgba(233, 185, 73, 0.6);
+  transform: translateY(-3px);
+}
+
+.music-card__cover-link {
+  display: block;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(233, 185, 73, 0.18);
+}
+
+.music-card__cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.music-card__title {
+  margin-top: 1.1rem;
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: #f2eca3;
+}
+
+.music-card__note {
+  margin-top: 0.5rem;
+  font-size: 0.93rem;
+  line-height: 1.55;
+  color: var(--color-muted);
+  flex-grow: 1;
+}
+
+.music-card__cta {
+  margin-top: 1rem;
+  color: var(--color-green);
+  font-size: 0.95rem;
+  text-decoration: none;
+  text-underline-offset: 3px;
+}
+
+.music-card__cta:hover,
+.music-card__cta:focus-visible {
+  color: #6ee7b7;
+  text-decoration: underline;
+}
+
+/* ---------- О проекте (GEO-текст) ---------- */
+.music-about {
+  padding: 4rem 0 var(--space-section);
+  max-width: 68ch;
+}
+
+.music-about__heading {
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--color-text);
+}
+
+.music-about p {
+  margin-top: 1rem;
+  color: var(--color-muted);
+  line-height: 1.7;
+}
+
+.music-about strong {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.music-about a {
+  color: var(--color-green);
+  text-decoration-color: rgba(52, 211, 153, 0.4);
+  text-underline-offset: 3px;
+}
+
+.music-about a:hover {
+  color: #6ee7b7;
+}
+
+/* ---------- Адаптивность и доступность ---------- */
+@media (max-width: 640px) {
+  .music-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .music-hero__title {
+    animation: none;
+  }
+  .music-card {
+    transition: none;
+  }
+}
