@@ -69,6 +69,22 @@ body.music-page {
   transition: border-color 0.2s ease, background 0.2s ease;
 }
 
+/* Ряд бейджей ссылок на площадки: band.link + ВКонтакте */
+.music-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 2rem;
+}
+
+.music-links .music-badge {
+  margin-top: 0;
+}
+
+.music-badge--iconless {
+  padding-left: 1.1rem;
+}
+
 .music-badge:hover,
 .music-badge:focus-visible {
   border-color: #e9b949;
