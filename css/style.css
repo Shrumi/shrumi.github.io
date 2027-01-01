@@ -417,6 +417,76 @@ body {
   color: #6ee7b7;
 }
 
+/* Кнопка «Демо» в карточке Suno Collection Keeper: открывает живую
+   Коллекцию в бакете. Градиент и свечение — от .button, форма — пилюля.
+   Зелёный старт чуть глубже (#047857 вместо #10b981): белый текст на
+   градиенте держит контраст AA (5.5:1), на исходном зелёном было 2.5:1. */
+.work-card__demo-row {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin: 1.1rem 0 1.2rem;
+}
+
+.work-card__demo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-height: 44px;
+  padding: 0.65rem 1.3rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #047857, var(--color-violet));
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  box-shadow: 0 0 20px rgba(124, 58, 237, 0.4), 0 2px 10px rgba(0, 0, 0, 0.35);
+  transition: filter 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.work-card__demo:hover {
+  filter: brightness(1.15);
+  transform: translateY(-2px);
+  box-shadow: 0 0 28px rgba(52, 211, 153, 0.45), 0 4px 14px rgba(0, 0, 0, 0.4);
+}
+
+.work-card__demo:active {
+  transform: translateY(0);
+  filter: brightness(0.98);
+}
+
+.work-card__demo:focus-visible {
+  outline: 2px solid var(--color-green);
+  outline-offset: 3px;
+}
+
+.work-card__demo-play {
+  flex-shrink: 0;
+  width: 0.8em;
+  height: 0.8em;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.35));
+}
+
+.work-card__demo-arrow {
+  flex-shrink: 0;
+  width: 1.05em;
+  height: 1.05em;
+  opacity: 0.9;
+  transition: transform 0.2s ease;
+}
+
+.work-card__demo:hover .work-card__demo-arrow {
+  transform: translateX(3px);
+}
+
+.work-card__demo-note {
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}
+
 /* ============================================================
    7. ПРИЗЫВ К ДЕЙСТВИЮ (CTA)
    ============================================================ */
@@ -660,6 +730,9 @@ body {
     animation: none;
   }
   .bg-art { transform: none !important; }
+  .work-card__demo:hover,
+  .work-card__demo:active { transform: none; }
+  .work-card__demo:hover .work-card__demo-arrow { transform: none; }
 }
 
 /* ============================================================
